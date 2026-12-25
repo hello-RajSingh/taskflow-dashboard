@@ -1,0 +1,259 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-color:aliceblue;
+    min-height:100vh;
+}
+
+.site-main{
+    width:100%;
+    margin: 5px auto;
+    display:grid;
+    grid-template-columns:1fr 4fr;
+    
+}
+.left-child{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    padding:20px 10px;
+    border:0.5px solid white;
+  
+    background-color:white;
+}
+.right-child{
+    min-height:100vh;
+   margin-left:25px;
+  
+    padding:10px 25px;
+}
+
+.child-1{
+    display:flex;
+    align-items:center;
+    gap:0px;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:800;
+}
+
+.logo-name{
+    font-size:25px;
+    font-weight:700;
+    color:royalblue;
+}
+.child-2{
+    margin-top:30px;
+}
+.nav{
+    margin-left:25px;
+}
+.nav-dashboard{
+ margin-bottom:20px;   
+ list-style:none;
+ display:flex;
+ align-items:center;
+ gap:7px;
+ padding:0px 5px;
+ cursor:pointer;
+
+}
+
+.nav-dashboard svg{
+    height:25px;
+    width:25px;
+    stroke-width:3;
+    stroke:black;
+}
+
+.icon-name{
+    padding:10px;
+    font-size:20px;
+    font-weight:800;
+}
+
+.nav-dashboard:hover{
+    background-color:aliceblue;
+    color:royalblue;
+    border-radius:10px;
+}
+
+
+.dashboard{
+    padding:0px 5px;
+    background-color:aliceblue;
+    color:royalblue;
+    border-radius:10px;
+   
+}
+
+.child-3{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-top:auto;
+    cursor:pointer;
+   
+}
+
+.logout-svg svg{
+    height:25px;
+    width:25px;
+    stroke-width:3;
+    stroke:black;
+}
+.logout{
+    color:gray;
+    font-weight:900;
+    font-size:20px;
+       padding:5px 5px;
+       border:1px solid transparent;
+   
+}
+
+.logout:hover{
+    color:red;
+    border:1px solid gray;
+ 
+    border-radius:10px;
+}
+
+
+
+/* Right part of Website */
+
+.content-1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid lightgray;
+  padding-bottom:35px;
+}
+ 
+.content-1 h1{
+    padding:10px 30px;
+    font-size:32px;
+}
+
+.content-A{
+    margin-right:20px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:5px 5px;
+    
+}
+.profile{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:42px;
+    height:42px;
+    border-radius:50%;
+   background-color:gray;
+   flex-shrink:0;
+}
+.name{
+    font-size:22px;
+    font-weight:600;
+}
+
+.profile svg {
+  width: 24px;        /* width="44" ko override kar dega */
+  height: 24px;       /* height="44" ko override kar dega */
+  stroke-width: 2;    /* weight (1.25 se mota ho jayega) */
+  stroke: black;  
+  cursor:pointer;
+ /* color bhi yahin se badal sakte ho */
+}
+
+.content-2{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+ 
+    
+    
+}
+.detail{
+    flex:1;
+    padding-left:30px;
+    padding-right:10px;
+    padding-top:10px;
+    padding-bottom:50px;
+    border:1px solid lightgray;
+    box-shadow:1px 1px 1px lightgray;
+    border-radius:7px;
+    background-color:white;
+}
+
+.graph{
+    display:flex;
+    align-items:center;
+    margin-top:10px;
+   
+    gap:10px;
+
+}
+.project-number{
+    font-size:32px;
+    font-weight:700;
+}
+
+.project-tracker svg{
+    width:22px;
+    height:22px;
+    stroke-width:3;
+    stroke:black;
+    margin-top:12px;
+}
+
+.detail h2{
+    margin-bottom:12px;
+     color:gray;
+    font-size:20px;
+}
+
+.content-3{
+    background-color:white;
+    border-radius:10px;
+    border:1px solid lightgray;
+    box-shadow:1px 1px 3px gray;
+    margin-top:15px;
+    padding:10px 25px;
+
+}
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    line-height:1.5;
+    padding:10px 15px;
+    border-bottom:2px solid aliceblue;
+    margin-top:10px;
+}
+
+.task:last-child{
+    border-bottom:none;
+    padding-bottom:0;
+}
+
+.task p{
+    color:gray;
+    font-size:20px;
+    font-weight:600;
+}
+
+.badge{
+    padding:5px 12px;
+    border-radius:99px;
+    border:1px solid aliceblue;
+}
+

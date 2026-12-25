@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:aliceblue;
+}
+
+.heading{
+   text-align:center;
+   margin-top:55px;
+}
+
+.heading h1{
+    font-size:45px;
+    font-weight:900;
+    color:black;
+}
+
+.heading p{
+    color:grey;
+    font-size:25px;
+    margin-top:12px;
+}
+
+.all-plans{
+    max-width:1400px;
+    margin: 40px auto 0;
+   display:flex;
+   gap:24px;
+}
+
+.plans{
+    flex:1;
+    background-color:white;
+    border:2px solid lightgray;
+    border-radius:10px;
+    padding:28px;
+    display:flex;
+    flex-direction:column;
+}
+
+.starter{
+    margin-top:10px;
+    border-bottom:2px solid #ddd;
+}
+
+.starter p:first-child{
+    color:grey;
+    font-size:20px;
+    font-weight:700;
+}
+
+.starter p:last-child{
+    color:black;
+    font-size:30px;
+    margin-top:10px;
+
+}
+.rupees{
+    font-weight:900;
+    font-size:45px;
+}
+
+.plans-benefit{
+    margin-top:30px;
+    line-height:1.4;
+    font-size:28px;
+    font-weight:900;
+    margin-left:20px;
+}
+.tick{
+    color:green;
+    margin-right:12px;
+}
+.get-started{
+    margin-top:85px;
+    padding:10px 25px;
+    background-color:white;
+    border:2px solid lightgray;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:20px;
+    font-weight:700;
+}
+
+.get-started:hover{
+    color:white;
+    background-color:royalblue;
+}
+
+ul{
+    list-style:none;
+    line-height:2.2;
+    margin:10px 10px;
+    font-size:20px;
+    font-weight:700;
+}
+
+.plans-info{
+    line-height:1.9;
+    font-size:25px;
+    font-weight:700;
+    border-bottom:2px solid lightgray;
+}
+
+.info{
+   
+    font-size:15px;
+    font-weight:600;
+    color:white;
+    background-color:royalblue;
+    border:2px solid #ddd;
+    border-radius:99px;
+    padding:10px 15px;
+}
+
+.pro{
+    margin-top:10px;
+    font-size:20px;
+    color:gray;
+}
+
+.popular{
+    border:5px solid royalblue;
+    border-radius:15px;
+}
+.popular:hover{
+    box-shadow:5px 8px 12px royalblue;
+}
+
+.plans:hover{
+    border:5px solid royalblue;
+    border-radius:15px;
+    
+}
+
+.upgrade{
+     margin-top:85px;
+    padding:10px 25px;
+    color:white;
+    background-color:royalblue;
+    border:2px solid lightgray;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:20px;
+    font-weight:800;
+}
+
+.upgrade:hover{
+     color:black;
+    background-color:aliceblue;
+}
+.contact{
+     margin-top:85px;
+    padding:10px 25px;
+    color:black;
+    background-color:white;
+    border:2px solid lightgray;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:20px;
+    font-weight:800;
+}
+
+.contact:hover{
+     color:white;
+    background-color:royalblue;
+}
