@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        body{
+            background-color:aliceblue;
+            padding:12px 28px;
+            
+            
+        }
+        h1{
+          padding:10px 50px;
+           width:35%;
+           margin:10px auto;
+            text-align:center;
+            margin-top:10px;
+            background-color:royalblue;
+            color:white;
+            border-radius:10px;
+            font-size:30px;
+            box-shadow:2px 4px 5px white;
+        }
+        form{
+            max-width:450px;
+            margin:10px auto;
+            padding:10px 28px;
+            background-color:aliceblue;
+            
+            border:1px solid black;
+            border-radius:10px;
+            box-shadow:2px 5px 5px grey;
+        }
+        label{
+            font-size:25px;
+            font-weight:700;
+            color:black;
+            display:flex;
+            padding-bottom:8px;
+            justify-content:center;
+        }
+        input{
+            width:100%;
+            padding:10px 20px;
+            border-radius:8px;
+            border:2px solid lightgrey;
+            color:blue;
+            font-weight:700;
+            font-size:20px;
+            cursor:pointer;
+        }
+        .gender{
+            display:flex;
+            font-weight:700;
+            font-size:20px;
+            
+        } 
+
+        .course{
+           width:100%;
+           padding:10px;
+           border-radius:10px;
+           font-weight:700;
+           font-size:20px;
+           cursor:pointer;
+            
+        }
+
+        button{
+            padding:15px 20px;
+            width:100%;
+            font-size:18px;
+            font-weight:700;
+            background-color:royalblue;
+            color:white;
+            cursor:pointer;
+            margin-top:7px;
+            border-radius:10px;
+            border:2px solid grey;
+
+        }
+
+        button:hover{
+            color:green;
+            background-color:aliceblue;
+        }
+
+      
+
+
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form onsubmit = "return validateForm()">
+        <label for="name">Your Name : </label>
+        <input type="text" name = "name" id = "name" required>
+        <br><br>
+        <label for="email">Email: </label>
+        <input type="email" name = "email" id = "email" required>
+        <br><br>
+        <label for="password">Password</label>
+        <input type="password" name = "password" id = "password" required>
+        <br><br>
+        <label for="mobile">Mobile No: </label>
+        <input type="text" name = "mobile" id="mobile" maxlength = "10" required>
+        <br><br>
+        <label for="gender">Gender : </label>
+        <div class="gender">
+        <input type="radio" id = "gender" name = "gender" value = "Male">Male
+        <input type="radio" id = "gender" name = "gender" value = "Female">Female
+        <input type="radio" id = "gender" name = "gender" value = "other">Other
+        </div>
+       
+        <br><br>
+       
+            <label for="course">Course : </label>
+             <select name="course" id="course" class = "course">
+            <option value="CSE">CSE</option>
+            <option value="IT">IT</option>
+            <option value="ME">ME</option>
+            <option value="CE">CE</option>
+        </select>
+       
+        <br><br>
+        <button type = "submit">Submit</button>
+    </form>
+    <script>
+        function validateForm(){
+            const name1 = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+            const mobile = document.getElementById("mobile").value;
+            const course = document.getElementById("course").value;
+
+            if(name1 === "" || email === "" || password === "" || mobile === "" || course === ""){
+                alert("All field are compulsory.");
+                return false;
+            } 
+            if(password.length != 7){
+                alert("Password exactly Contain 7 letters.");
+                return false;
+            }
+            if(mobile.length != 10 || isNaN(mobile)){
+                alert("Mobile Number must contain exactly 10 digit.")
+                return false;
+            }
+            alert("Form submitted Successfully.");
+            return true;
+        }
+    </script>
+</body>
+</html>

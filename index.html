@@ -1,160 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration Form</title>
-    <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-        }
-        body{
-            background-color:aliceblue;
-            padding:12px 28px;
-            
-            
-        }
-        h1{
-          padding:10px 50px;
-           width:35%;
-           margin:10px auto;
-            text-align:center;
-            margin-top:10px;
-            background-color:royalblue;
-            color:white;
-            border-radius:10px;
-            font-size:30px;
-            box-shadow:2px 4px 5px white;
-        }
-        form{
-            max-width:450px;
-            margin:10px auto;
-            padding:10px 28px;
-            background-color:aliceblue;
-            
-            border:1px solid black;
-            border-radius:10px;
-            box-shadow:2px 5px 5px grey;
-        }
-        label{
-            font-size:25px;
-            font-weight:700;
-            color:black;
-            display:flex;
-            padding-bottom:8px;
-            justify-content:center;
-        }
-        input{
-            width:100%;
-            padding:10px 20px;
-            border-radius:8px;
-            border:2px solid lightgrey;
-            color:blue;
-            font-weight:700;
-            font-size:20px;
-            cursor:pointer;
-        }
-        .gender{
-            display:flex;
-            font-weight:700;
-            font-size:20px;
-            
-        } 
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+        <meta name = "author" content = "Raj Singh">
+        <title>Dashboard</title>
+        <meta name = "description" content="Dashboard who contain data about daily task">
+        <link rel="stylesheet" href="dashboard.css">
+    </head>
+        <body>
+            <!-- Main Content -->
+           <main class="site-main">
+            <!-- left part of site -->
+            <div class="left-child">
+                <div class="child-1">
+                    <span class="logo">⚡</span>
+                    <span class="logo-name">TaskFlow</span>
+                </div>
+                <div class="child-2">
+                    <div class="nav">
+                        <div class="nav-dashboard dashboard"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#dce3e3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-grid preview-icon"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span class="icon-name">Dashboard</span></div>
+                        <div class="nav-dashboard"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#dce3e3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-open-dot preview-icon"><path d="m6 14 1.45-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.55 6a2 2 0 0 1-1.94 1.5H4a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2h3.93a2 2 0 0 1 1.66.9l.82 1.2a2 2 0 0 0 1.66.9H18a2 2 0 0 1 2 2v2"/><circle cx="14" cy="15" r="1"/></svg><span class="icon-name">Projects</span></div>
+                        <div class="nav-dashboard"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#dce3e3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-check preview-icon"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/></svg><span class="icon-name">Tasks</span></div>
+                        <div class="nav-dashboard"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="44" viewBox="0 0 24 24" fill="none" stroke="#dce3e3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-group preview-icon"><path d="M17 21v-1a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v1"/><path d="M19 10h1a2 2 0 0 1 2 2v1"/><path d="M5 10H4a2 2 0 0 0-2 2v1"/><circle cx="12" cy="11" r="3"/><circle cx="18" cy="4" r="2"/><circle cx="6" cy="4" r="2"/></svg><span class="icon-name">Teams</span></div>
+                        <div class="nav-dashboard"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="44" viewBox="0 0 24 24" fill="none" stroke="#dce3e3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings preview-icon"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></svg><span class="icon-name">Settings</span></div>
 
-        .course{
-           width:100%;
-           padding:10px;
-           border-radius:10px;
-           font-weight:700;
-           font-size:20px;
-           cursor:pointer;
-            
-        }
+                    </div>
+                </div>
+                <div class="child-3">
+                    <span class = "logout-svg"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#dce3e3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-arrow-right-exit preview-icon"><path d="M11 12h10"/><path d="m17 16 4-4-4-4"/><path d="M21 6.33V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-1.33"/></svg></span>
+                    <p class = "logout">Logout</p>
+                </div>
+            </div>
+            <!-- Right part of site -->
+            <div class="right-child">
 
-        button{
-            padding:15px 20px;
-            width:100%;
-            font-size:18px;
-            font-weight:700;
-            background-color:royalblue;
-            color:white;
-            cursor:pointer;
-            margin-top:7px;
-            border-radius:10px;
-            border:2px solid grey;
+                <div class="content-1">
+                    <h1>Dashboard</h1>
+                    <div class="content-A">
+                        <span class="profile"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#dce3e3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user preview-icon"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+                        <span class="name">Raj</span>
+                    </div>
+                </div>
 
-        }
+                <div class="content-2">
+                    <div class="detail">
+                        <h2>Active Projects</h2>
+                        <div class="graph">
+                            <span class = "project-number">12</span>
+                            <span class = "project-tracker"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#dce3e3" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-stairs-arrow-up-right preview-icon"><path d="M2 21h4a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1V7a1 1 0 0 1 1-1h4"/><path d="M5 3h4v4"/><path d="M9 3 3 9"/></svg></span>
+                        </div>
+                    </div>
+                    <div class="detail">
+                        <h2>Pending Tasks</h2>
+                        <span class="project-number">28</span>
+                    </div>
+                    <div class="detail">
+                        <h2>Completed</h2>
+                        <span class="project-number">84</span>
+                    </div>
+                </div>
 
-        button:hover{
-            color:green;
-            background-color:aliceblue;
-        }
-
-      
+                <div class="content-3">
+                    <h2>Recent Tasks</h2>
+                    <div class="task">
+                        <p>Fix login bug</p>
+                        <span class="badge" style="color:royalblue; background-color:aliceblue; ">In Progress</span>
+                    </div>
+                    <div class="task">
+                        <p>Update Database schema</p>
+                        <span class="badge" style="color:green; background-color:honeydew;">Completed</span>
+                    </div>
+                    <div class="task">
+                        <p>Design home page</p>
+                        <span class="badge" style="background-color:lightgray; color:black;">Pending</span>
+                    </div>
+                </div>
+               
+            </div>
+           </main> 
 
 
-    </style>
-</head>
-<body>
-    <h1>Student Registration Form</h1>
-    <form onsubmit = "return validateForm()">
-        <label for="name">Your Name : </label>
-        <input type="text" name = "name" id = "name" required>
-        <br><br>
-        <label for="email">Email: </label>
-        <input type="email" name = "email" id = "email" required>
-        <br><br>
-        <label for="password">Password</label>
-        <input type="password" name = "password" id = "password" required>
-        <br><br>
-        <label for="mobile">Mobile No: </label>
-        <input type="text" name = "mobile" id="mobile" maxlength = "10" required>
-        <br><br>
-        <label for="gender">Gender : </label>
-        <div class="gender">
-        <input type="radio" id = "gender" name = "gender" value = "Male">Male
-        <input type="radio" id = "gender" name = "gender" value = "Female">Female
-        <input type="radio" id = "gender" name = "gender" value = "other">Other
-        </div>
-       
-        <br><br>
-       
-            <label for="course">Course : </label>
-             <select name="course" id="course" class = "course">
-            <option value="CSE">CSE</option>
-            <option value="IT">IT</option>
-            <option value="ME">ME</option>
-            <option value="CE">CE</option>
-        </select>
-       
-        <br><br>
-        <button type = "submit">Submit</button>
-    </form>
-    <script>
-        function validateForm(){
-            const name1 = document.getElementById("name").value;
-            const email = document.getElementById("email").value;
-            const password = document.getElementById("password").value;
-            const mobile = document.getElementById("mobile").value;
-            const course = document.getElementById("course").value;
-
-            if(name1 === "" || email === "" || password === "" || mobile === "" || course === ""){
-                alert("All field are compulsory.");
-                return false;
-            } 
-            if(password.length != 7){
-                alert("Password exactly Contain 7 letters.");
-                return false;
-            }
-            if(mobile.length != 10 || isNaN(mobile)){
-                alert("Mobile Number must contain exactly 10 digit.")
-                return false;
-            }
-            alert("Form submitted Successfully.");
-            return true;
-        }
-    </script>
-</body>
+        </body>
 </html>
