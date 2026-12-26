@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="author" content="Raj Singh">
-        <meta name="viewport" content="width=device-width,Initial-Scale=1.0">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <meta name="description" content="A Booking form who book appointment">
         <title>Booking Form</title>
         <link rel="stylesheet" href="bookingForm.css">
@@ -28,13 +28,13 @@
 
                     <div class="detail">
                         <label for="mobile">Phone Number </label>
-                        <input type="text" name="mobile" id="mobile" maxlength="10" placeholder="Enter 10 digit Phone Number" required>
+                        <input type="tel" name="mobile" id="mobile" maxlength="10" placeholder="Enter 10 digit Phone Number" required>
                     </div>
 
                     <div class="detail">
                         <label for="service">Select Service</label>
-                        <select name="service" id="service">
-                            <option value="none"></option>
+                        <select name="service" id="service" required>
+                            <option value="">-- Select a Service --</option>
                             <option value="haircut">Haircut</option>
                             <option value="beardTrim">Beard Trim</option>
                             <option value="haircutandBeard">Haircut + Beard</option>
