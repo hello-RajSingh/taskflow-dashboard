@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Raj Singh">
+        <meta name="viewport" content="width=device-width,Initial-Scale=1.0">
+        <meta name="description" content="A Booking form who book appointment">
+        <title>Booking Form</title>
+        <link rel="stylesheet" href="bookingForm.css">
+    </head>
+    <body>
+        <div class="main-content">
+            <div class="child-A">
+                <h1>Book Appointment</h1>
+                <p>Quick Login & Slot Booking</p>
+            </div>
+            <div class="child-B">
+                <form action="#">
+                    <div class="detail">
+                        <label for="name">Full Name</label>
+                        <input type="text" name="name" id="name" placeholder="Enter your Full Name" required>
+                    </div>
+
+                    <div class="detail">
+                        <label for="email">Email Address</label>
+                        <input type="email" name="email" id="email" placeholder="Enter Email Address" required>
+                    </div>
+
+                    <div class="detail">
+                        <label for="mobile">Phone Number </label>
+                        <input type="text" name="mobile" id="mobile" maxlength="10" placeholder="Enter 10 digit Phone Number" required>
+                    </div>
+
+                    <div class="detail">
+                        <label for="service">Select Service</label>
+                        <select name="service" id="service">
+                            <option value="none"></option>
+                            <option value="haircut">Haircut</option>
+                            <option value="beardTrim">Beard Trim</option>
+                            <option value="haircutandBeard">Haircut + Beard</option>
+                            <option value="Facial">Facial / Head Massage</option>
+                        </select>
+                    </div>
+
+                    <div class="detail">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" name="date" id="date" required>
+                    </div>
+
+                    <button type = "submit" class="btn">Confirm Booking</button>
+
+                </form>
+            </div>
+            <div class="child-C">
+                <p>Already have an account?<a href="#">Login</a></p>
+            </div>
+        </div>
+    </body>
+</html>
