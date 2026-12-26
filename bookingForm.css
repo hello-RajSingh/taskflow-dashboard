@@ -123,3 +123,18 @@ form{
     outline: none;
     border-color: royalblue;
 }
+
+
+@media (max-width: 480px) {
+    .main-content{
+        padding: 18px 15px;
+    }
+    .child-B{
+        padding:10px 0;
+    }
+
+    .detail input, .detail select{
+        font-size:15px;
+        padding:px 10px;
+    }
+}
